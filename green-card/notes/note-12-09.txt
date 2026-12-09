@@ -1,0 +1,23 @@
+Hi Mikala,
+
+Thank you for checking, and sorry for the confusion. Both ARE full-length, peer-reviewed papers published in the CVPR 2026 proceedings. To clarify how CVPR is structured:
+
+- Main conference: CVPR 2026 received about 16,000 submissions, and all of them went through the same peer review process. About 4,000 papers were accepted to the main track, and an additional 1,700 were accepted to the Findings track (for those not accepted to main track)
+- Workshops: CVPR also hosts workshops, which have their own separate submission and peer review processes.
+
+Papers from the main track, the Findings track, and the workshops are all included in the CVPR 2026 proceedings, and all of them are full-length peer-review papers.
+
+My two papers are:
+
+- "TICON: A Slide-Level Tile Contextualizer for Histopathology Representation Learning": accepted to the Findings track of the CVPR 2026 main conference. It was selected from the same pool of about 16,000 submissions and went through the same review process as the main track papers.
+
+- "Gen-SIS: Generative Self-augmentation Improves Self-supervised Learning": accepted to the 5th Data-Centric Computer Vision (DataCV) Workshop at CVPR 2026 through the workshop's own peer review process, where it received the Best Paper Award (1 out of 26 accepted papers).
+
+My concern was only that neither paper is a main track paper, so I wanted to make sure the brief describes them accurately as a CVPR 2026 Findings paper and a CVPR 2026 workshop paper. Also, Google Scholar Metrics lists the CVPR Workshops separately from the main conference, and the Findings track is new this year, so the current Google Scholar ranking, which is based on previous years' data, does not cover any Findings papers. To be safe, it may be better not to emphasize the CVPR #1 ranking for these two papers, but these two can still be submitted as evidence for publications.
+
+Regarding the presentations, the AMIA 2025 Informatics Summit and the 2025 Trillion Parameter Consortium Workshop presentations were not unsolicited invitations. In both cases, I submitted an abstract, and it was selected for presentation.
+
+Thank you!
+
+Best,
+Zilinghan
