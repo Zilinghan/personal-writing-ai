@@ -1,0 +1,29 @@
+DTRA/JSTO Trustworthy Rapid Approvals of Countermeasures
+Performer Monthly Status Report (MSR) Template 
+Erin C.S. Acquesta, eacques@sandia.gov
+Raga Krishnakumar, kckrishn@sandia.gov
+
+Due: Monthly on the 7th unless there is an alternative negotiated timeline. 
+ 
+Status of Previous Research Sprint Tasks
+We completed and scaled multi-node, multi-GPU Distributed Data Parallel (DDP) support in APPFL, enabling full fine-tuning of the Evo2 foundation model on the three FORGE site datasets. With DDP now built into APPFL, future federated fine-tuning of Evo2 and other large foundation models will be more efficient. Initial results show that federated learning (FL) and centralized learning (CL) achieve very similar performance. We also worked with LLNL to extend federated Evo2 fine-tuning to LLNL's own AMD-based training stack. LLNL ran the APPFL client on Tuolumne (8 nodes, 32 GPUs), and the client successfully reached the step of connecting to the TRAC server.
+In addition, we worked with LANL to develop a more advanced MLFlow experiment tracking capability. Each client can now run its own MLFlow tracker for local training metrics and also report these metrics to the server, where a server-side MLFlow tracker shows the metrics from all clients in one place. This finer-grained, per-client view of the federated experiment will be important for understanding the performance differences between CL and FL that LANL reported earlier.
+Current Research Sprint Tasks
+We will continue working with LANL to investigate the model performance differences between centralized learning (CL) and federated learning (FL), including discrepancies between APPFL and Flower, and to identify strategies to improve federated model performance. The new client- and server-side MLFlow tracking capability will support this investigation by providing per-client training metrics. The planned activities include
+•	Reproduce and analyze performance differences: Coordinate with LANL to obtain experiment configurations, hyperparameters, evaluation metrics, and NERSC data paths. Reproduce the reported results and investigate potential causes of performance differences between CL, APPFL, and Flower.
+•	Evaluate data distribution effects: Create homogeneous (IID) data partitions through random splitting and compare FL and CL performance to determine whether data heterogeneity contributes to the observed gaps.
+•	Optimize federated training strategies: Evaluate advanced aggregation and optimization algorithms, including FedAvgM, FedAdam, FedAdagrad, FedYogi, and FedProx. Explore smaller batch sizes, fewer local training steps, and hyperparameter tuning to improve model convergence and performance.
+•	Explore data characterization using AIDRIN: Investigate the feasibility of using AIDRIN to extract dataset metadata, characterize participant-level data distributions, and identify potential sources of heterogeneity before federated training.
+Blockers, Discussion Topics, or Comments
+No blockers. 
+ 
+
+Opportunities
+
+Accomplishments 
+We completed multi-node, multi-GPU full fine-tuning of Evo2 with APPFL on the three FORGE site datasets, with FL performing comparably to CL, and extended federated Evo2 fine-tuning to LLNL's AMD-based Tuolumne system.
+Issues 
+None noted. 
+Risks
+None noted.
+

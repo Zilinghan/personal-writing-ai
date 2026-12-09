@@ -1,0 +1,22 @@
+Hi Mikala,
+
+Thank you for preparing the legal brief! I have reviewed it and uploaded a version with my comments and a few tracked changes. The main points are:
+
+1. CVPR: My two CVPR 2026 papers are a workshop paper and a Findings paper, not main conference papers. To avoid questions from USCIS, I suggest removing CVPR from the venue lists and replacing it with ICML (my FedQueue paper). I included the Google Scholar ranking links in the comments.
+
+2. Citation count: The brief uses both 372 and 353. These should be the same and match the Google Scholar screenshot. The current count is 381 if a new screenshot is needed.
+
+3. Independent citations: All five examples cite the same paper (FedCompass). I suggested two additional papers that cite and use APPFL, and I can provide the PDFs if needed.
+
+4. Funding: The brief mentions funding from France. We collaborate with French institutions, but that funding goes to our collaborators rather than to me, so please advise whether it should be removed.
+
+5. Presentations: My AMIA and TPC talks were selected through abstract submission, not unsolicited invitations. Please reword or remove that paragraph, whichever you think is safer.
+
+6. Teaching Assistant: Please advise whether the TA position counts toward the three years of research experience. Without it, I still have more than three years.
+
+7. Other items: the petitioner's legal name (UChicago Argonne, LLC), the expert letter signers' titles, adding the NSF panel to the recognition section, the NRAO wording, and a few typos.
+
+Please let me know if you have any questions. Thank you!
+
+Best,
+Zilinghan

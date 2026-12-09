@@ -1,0 +1,17 @@
+Hi Mikala,
+
+Thank you for flagging this. I can confirm that the paper "FedQueue: Queue-Aware Federated Learning for Cross-Facility HPC Training" was accepted and officially published at the International Conference on Machine Learning (ICML) 2026. Google Scholar occasionally fails to pick up the final published version of a paper, which is why it was still listed as an arXiv preprint. I have now updated my Google Scholar profile to list it as an ICML 2026 conference paper. Could you please take a look and let me know if it looks good?
+
+It also looks like I may have missed uploading the official version earlier. In my message on September 2, I mentioned this paper when I uploaded my updated CV:
+
+"FedQueue paper is online at https://openreview.net/pdf?id=ODWi7lbMGU, update its paper link"
+
+I have now uploaded the official published version of the paper under "Reviewed/Signed Forms & Documents." I was not sure where was the right place for it, so please let me know if I should move it elsewhere. The paper is also publicly available at the following links:
+
+- https://openreview.net/forum?id=ODWi7lbMGU
+- https://openreview.net/pdf?id=ODWi7lbMGU
+
+Please let me know if you need anything else.
+
+Best,
+Zilinghan
